@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Đã gửi hồ sơ — Team247 Media</title>
+  <link rel="icon" type="image/png" href="/assets/icon-1024.png">
+  <link rel="stylesheet" href="/assets/style.css">
+  <link rel="stylesheet" href="/careers/assets/careers-form.css">
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="/"><span class="brand-dot"></span>TEAM247 MEDIA</a>
+    </div>
+  </header>
+  <main class="container careers-wrap">
+  <div class="card">
+    <span class="badge" style="background:rgba(34,197,94,0.16);border-color:rgba(34,197,94,0.35);color:#bbf7d0;">Đã ghi nhận</span>
+    <h1>Cảm ơn bạn đã ứng tuyển</h1>
+    <p class="lead">Hồ sơ đã được lưu an toàn trên hệ thống Team247 Ads Desk. Bộ phận tuyển dụng sẽ liên hệ qua số điện thoại hoặc email bạn cung cấp.</p>
+    <p class="form-hint" id="ref-line"></p>
+    <div class="cta-row" style="margin-top:24px;">
+      <a class="btn btn-primary" href="../">Nộp hồ sơ khác</a>
+      <a class="btn btn-secondary" href="/">Về trang chủ</a>
+    </div>
+  </div>
+  </main>
+  <script>
+    var id = sessionStorage.getItem("team247_apply_id");
+    if (id) {
+      document.getElementById("ref-line").textContent = "Mã tham chiếu: " + id;
+    }
+  </script>
+</body>
+</html>

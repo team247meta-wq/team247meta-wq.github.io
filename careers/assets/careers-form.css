@@ -1,0 +1,92 @@
+.careers-wrap {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 48px 0 56px;
+}
+
+.careers-disclaimer {
+  font-size: 0.88rem;
+  color: var(--muted);
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 14px 16px;
+  margin-bottom: 28px;
+  line-height: 1.55;
+}
+
+.apply-form {
+  display: grid;
+  gap: 18px;
+}
+
+.apply-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 0.92rem;
+  font-weight: 500;
+  color: #dbe4ff;
+}
+
+.apply-form input,
+.apply-form select,
+.apply-form textarea {
+  font-family: inherit;
+  font-size: 1rem;
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: rgba(7, 11, 31, 0.65);
+  color: var(--text);
+}
+
+.apply-form input:focus,
+.apply-form select:focus,
+.apply-form textarea:focus {
+  outline: 2px solid rgba(79, 107, 255, 0.45);
+  outline-offset: 1px;
+}
+
+.apply-form textarea {
+  min-height: 96px;
+  resize: vertical;
+}
+
+.form-hint {
+  font-size: 0.82rem;
+  font-weight: 400;
+  color: var(--muted);
+}
+
+.form-status {
+  font-size: 0.95rem;
+  padding: 12px 14px;
+  border-radius: 10px;
+  display: none;
+}
+
+.form-status.is-error {
+  display: block;
+  background: rgba(225, 29, 72, 0.12);
+  border: 1px solid rgba(225, 29, 72, 0.35);
+  color: #fecdd3;
+}
+
+.form-status.is-ok {
+  display: block;
+  background: rgba(34, 197, 94, 0.12);
+  border: 1px solid rgba(34, 197, 94, 0.35);
+  color: #bbf7d0;
+}
+
+.apply-form button[type="submit"] {
+  margin-top: 8px;
+  cursor: pointer;
+  border: none;
+}
+
+.apply-form button[type="submit"]:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}

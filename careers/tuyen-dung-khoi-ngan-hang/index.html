@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tuyển dụng Khối Ngân hàng &amp; Tài chính — Team247 Media</title>
+  <meta name="description" content="Nộp hồ sơ ứng tuyển vị trí ngân hàng và tài chính qua Team247 Media. Thu thập thông tin minh bạch, bảo mật dữ liệu cá nhân.">
+  <meta property="og:title" content="Tuyển dụng Khối Ngân hàng &amp; Tài chính — Team247">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://team247meta-wq.github.io/careers/tuyen-dung-khoi-ngan-hang/">
+  <meta name="theme-color" content="#070b1f">
+  <!-- Cấu hình URL Ads Desk public (POST /api/careers/apply). Khi chạy local Next, bỏ trống meta để dùng cùng origin. -->
+  <meta name="team247-apply-api" content="">
+  <link rel="icon" type="image/png" href="/assets/icon-1024.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/style.css">
+  <link rel="stylesheet" href="../assets/careers-form.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="/"><span class="brand-dot"></span>TEAM247 MEDIA</a>
+      <nav class="nav-links">
+        <a href="/">Trang chủ</a>
+        <a href="/careers/">Tuyển dụng</a>
+        <a href="/privacy/">Bảo mật</a>
+        <a class="active" href="/careers/tuyen-dung-khoi-ngan-hang/">Khối NH &amp; TC</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container careers-wrap">
+    <span class="badge">EMPLOYMENT · Equal Opportunity</span>
+    <h1>Ứng tuyển Khối Ngân hàng &amp; Tài chính</h1>
+    <p class="lead">
+      Team247 Media vận hành trang thu hồ sơ cho chiến dịch tuyển dụng đối tác trong lĩnh vực ngân hàng thương mại và dịch vụ tài chính.
+      Vui lòng điền thông tin chính xác — chúng tôi chỉ dùng dữ liệu để liên hệ phỏng vấn.
+    </p>
+
+    <div class="careers-disclaimer" role="note">
+      <strong>Lưu ý minh bạch:</strong> Trang do <strong>Team247 Media</strong> vận hành, không phải website chính thức của bất kỳ ngân hàng nào.
+      Logo, tên thương hiệu ngân hàng không được sử dụng tại đây. Ứng viên từ <strong>18 tuổi trở lên</strong>.
+      Xem <a href="/privacy/">Chính sách bảo mật</a> và <a href="/terms/">Điều khoản</a>.
+    </div>
+
+    <form class="apply-form card" id="apply-form" enctype="multipart/form-data" novalidate>
+      <label>
+        Họ và tên *
+        <input name="fullName" autocomplete="name" required maxlength="120" placeholder="Nguyễn Văn A">
+      </label>
+      <label>
+        Số điện thoại *
+        <input name="phone" type="tel" autocomplete="tel" required maxlength="20" placeholder="09xx xxx xxx">
+      </label>
+      <label>
+        Email *
+        <input name="email" type="email" autocomplete="email" required maxlength="180" placeholder="you@email.com">
+      </label>
+      <label>
+        Tỉnh / Thành phố
+        <input name="city" maxlength="80" placeholder="Hà Nội, TP.HCM, …">
+      </label>
+      <label>
+        Vị trí quan tâm
+        <select name="position">
+          <option value="">— Chọn vị trí —</option>
+          <option value="sales-banking">Chuyên viên Kinh doanh / Bán hàng Ngân hàng</option>
+          <option value="customer-service">Chăm sóc Khách hàng / Quầy giao dịch</option>
+          <option value="credit-analyst">Tín dụng / Thẩm định</option>
+          <option value="operations">Vận hành &amp; Hỗ trợ nghiệp vụ</option>
+          <option value="other">Khác (ghi trong ghi chú)</option>
+        </select>
+      </label>
+      <label>
+        Ghi chú ngắn
+        <textarea name="note" maxlength="800" placeholder="Kinh nghiệm, kỳ vọng mức thu nhập (tuỳ chọn)…"></textarea>
+      </label>
+      <label>
+        Đính kèm CV (PDF, DOC, DOCX) *
+        <input name="cv" type="file" accept=".pdf,.doc,.docx,application/pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document" required>
+        <span class="form-hint">Tối đa 8MB. Chỉ lưu trên hệ thống Team247 Ads Desk (máy chủ bảo mật).</span>
+      </label>
+      <input type="hidden" name="source" value="careers-tuyen-dung-khoi-ngan-hang">
+      <div id="form-status" class="form-status" aria-live="polite"></div>
+      <button type="submit" class="btn btn-primary" id="submit-btn">Gửi hồ sơ</button>
+    </form>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <span>© Team247 Media · Trang tuyển dụng đối tác</span>
+      <nav class="footer-links">
+        <a href="/privacy/">Bảo mật</a>
+        <a href="/terms/">Điều khoản</a>
+        <a href="mailto:team247meta@gmail.com">Liên hệ</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const params = new URLSearchParams(location.search);
+      const utmKeys = ["utm_source", "utm_medium", "utm_campaign", "utm_content"];
+      const utm = {};
+      utmKeys.forEach(function (k) {
+        const v = params.get(k);
+        if (v) utm[k] = v;
+      });
+
+      function resolveApplyUrl() {
+        const meta = document.querySelector('meta[name="team247-apply-api"]');
+        const configured = meta && meta.content ? meta.content.trim() : "";
+        if (configured) return configured;
+        const host = location.hostname;
+        if (host === "localhost" || host === "127.0.0.1") {
+          return location.origin + "/api/careers/apply";
+        }
+        const stored = localStorage.getItem("team247_apply_api");
+        if (stored) return stored;
+        return location.origin + "/api/careers/apply";
+      }
+
+      const form = document.getElementById("apply-form");
+      const statusEl = document.getElementById("form-status");
+      const submitBtn = document.getElementById("submit-btn");
+
+      form.addEventListener("submit", async function (e) {
+        e.preventDefault();
+        statusEl.className = "form-status";
+        statusEl.textContent = "";
+        submitBtn.disabled = true;
+
+        const fd = new FormData(form);
+        if (Object.keys(utm).length) {
+          fd.set("source", fd.get("source") + "|" + JSON.stringify(utm));
+        }
+
+        const applyUrl = resolveApplyUrl();
+        try {
+          const res = await fetch(applyUrl, {
+            method: "POST",
+            body: fd,
+            mode: "cors",
+          });
+          const data = await res.json().catch(function () { return {}; });
+          if (!res.ok || !data.ok) {
+            throw new Error(data.error || "Không gửi được hồ sơ. Kiểm tra kết nối Desk API.");
+          }
+          sessionStorage.setItem("team247_apply_id", data.id || "");
+          location.href = "./thanks/";
+        } catch (err) {
+          statusEl.className = "form-status is-error";
+          statusEl.textContent = err.message || "Lỗi mạng.";
+          if (location.hostname === "team247meta-wq.github.io" && !localStorage.getItem("team247_apply_api")) {
+            statusEl.textContent += " Cần meta team247-apply-api trỏ tới URL public của Ads Desk (/api/careers/apply) hoặc tunnel khi dev.";
+          }
+        } finally {
+          submitBtn.disabled = false;
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
